@@ -1,54 +1,119 @@
-# Python Quiz Game — Week 2
+# QuizCraft – Flashcard & Quiz Trainer
 
-A beginner-friendly command-line quiz app built with Python. It supports separate question decks, multiple-choice questions, and saved player statistics.
+QuizCraft is a Python-based flashcard and quiz application that helps users practise questions, test their knowledge, track quiz performance, and save their own quiz decks.
 
-## Files
+## Features
 
-- `main.py` — player name, menu, and app flow
-- `models.py` — `Question`, `Deck`, and `QuizSession` classes
-- `storage.py` — loading and saving player progress
-- `decks.json` — quiz questions organised into decks
-- `progress.json` — automatically stores each player's attempts
+### 1. Saved Quiz Decks
+- Choose from available quiz decks.
+- Play quizzes using saved questions.
+- Supports multiple-choice and text-based questions.
+- Questions are shuffled during each quiz.
 
-## Requirements
+### 2. Online Quiz Integration
+- Fetches questions from the **Open Trivia Database (OpenTDB)** API.
+- Allows users to choose the number of questions.
+- Supports Easy, Medium, Hard, and Any difficulty.
+- Displays multiple-choice questions with shuffled answer options.
+- Decodes HTML entities for readable questions and answers.
+
+### 3. Deck Management
+- Save online quiz questions as permanent decks.
+- Store decks in `decks.json`.
+- Reuse saved online questions in future sessions.
+
+### 4. Progress Tracking
+- Saves quiz results in `progress.json`.
+- Tracks quiz attempts.
+- Displays the best score and percentage for each deck.
+
+### 5. Error Handling
+- Handles API connection errors.
+- Handles request timeouts.
+- Handles invalid API responses.
+- Allows users to continue playing saved offline decks when the online API is unavailable.
+
+## Technologies Used
 
 - Python 3
-- No external packages required
+- Requests
+- JSON
+- Open Trivia Database API
+- Git and GitHub
 
-## Run the app
+## Project Structure
 
-1. Download or clone this repository.
-2. Open a terminal in the project folder.
-3. Run:
-
-   ```bash
-   python3 main.py
-   ```
-
-4. Enter a player name, choose a deck, and play.
-5. Choose **View my stats** to see attempts and best scores.
-
-Progress is saved automatically in `progress.json`. Different player names have separate histories.
-
-## Add questions
-
-Open `decks.json`. Each deck has a `name` and a `questions` list. A typed-answer question uses `text` and `answer`:
-
-```json
-{
-  "text": "What does CPU stand for?",
-  "answer": "Central Processing Unit"
-}
+```text
+python-quiz-game/
+│
+├── main.py          # Main application and menu
+├── models.py        # Question, Deck and QuizSession classes
+├── storage.py       # Progress and score management
+├── api.py           # Open Trivia Database API integration
+├── decks.json       # Saved quiz decks
+├── progress.json    # Player quiz history and statistics
+└── README.md        # Project documentation
 ```
 
-A multiple-choice question also has a `choices` list. Store the correct answer as its letter:
+## Installation and Setup
+### 1. Navigate to the project folder
 
-```json
-{
-  "text": "Which SQL command retrieves data?",
-  "answer": "B",
-  "choices": ["INSERT", "SELECT", "UPDATE", "DELETE"]
-}
+```bash
+cd python-quiz-game
 ```
 
-The correct letter corresponds to the option position: A is the first option, B is the second, and so on.
+### 2. Install the required package
+
+```bash
+python3 -m pip install requests
+```
+
+### 3. Run the application
+
+```bash
+python3 main.py
+```
+
+## How to Use
+
+1. Enter your player name.
+2. Choose a saved quiz deck or start an online quiz.
+3. Select the number of questions.
+4. Choose the difficulty level.
+5. Answer the questions.
+6. View your quiz score.
+7. Save online questions as a permanent deck if desired.
+8. View your quiz statistics from the main menu.
+
+## API Used
+
+**Open Trivia Database (OpenTDB)**
+
+API endpoint:
+
+https://opentdb.com/api.php
+
+The application uses the API to retrieve multiple-choice trivia questions in JSON format.
+
+## Learning Outcomes
+
+Through this project, I practised:
+
+- Working with external APIs using Python Requests.
+- Handling JSON responses.
+- Implementing exception handling.
+- Working with classes and object-oriented programming.
+- Managing persistent data using JSON files.
+- Building reusable functions and modules.
+- Integrating online functionality into an existing Python application.
+
+## Future Improvements
+
+- Add quiz categories.
+- Add a graphical user interface.
+- Add more question formats.
+- Improve player performance analytics.
+
+---
+
+**Developed as part of the SkillMe Python Internship – Week 3 Project.**

@@ -1,0 +1,120 @@
+[
+    {
+        "name": "Python",
+        "questions": [
+            {
+                "text": "What does CPU stand for?",
+                "answer": "Central Processing Unit"
+            },
+            {
+                "text": "Which keyword is used to define a function in Python?",
+                "answer": "def"
+            },
+            {
+                "text": "Which symbol is used for a single-line comment in Python?",
+                "answer": "#"
+            },
+            {
+                "text": "What is the result of 5 + 3 in Python?",
+                "answer": "8"
+            },
+            {
+                "text": "Which data type stores True or False?",
+                "answer": "boolean"
+            },
+            {
+                "text": "Which function displays output in Python?",
+                "answer": "print"
+            },
+            {
+                "text": "Which loop repeats while a condition is true?",
+                "answer": "while"
+            },
+            {
+                "text": "Which function gets input from the user?",
+                "answer": "input"
+            },
+            {
+                "text": "Which keyword is used to make a decision?",
+                "answer": "if"
+            },
+            {
+                "text": "Which string method converts text to lowercase?",
+                "answer": "lower"
+            }
+        ]
+    },
+    {
+        "name": "DBMS",
+        "questions": [
+            {
+                "text": "What does DBMS stand for?",
+                "answer": "Database Management System",
+                "choices": [
+                    "Data Backup Management Software",
+                    "Database Management System",
+                    "Digital Base Management System",
+                    "Data Basic Monitoring System"
+                ]
+            },
+            {
+                "text": "Which key uniquely identifies each row in a table?",
+                "answer": "A",
+                "choices": [
+                    "Primary key",
+                    "Foreign key",
+                    "Candidate value",
+                    "Composite row"
+                ]
+            },
+            {
+                "text": "Which SQL command is used to retrieve data?",
+                "answer": "B",
+                "choices": [
+                    "INSERT",
+                    "SELECT",
+                    "UPDATE",
+                    "DELETE"
+                ]
+            },
+            {
+                "text": "What does SQL stand for?",
+                "answer": "Structured Query Language"
+            },
+            {
+                "text": "Which key links two tables?",
+                "answer": "C",
+                "choices": [
+                    "Primary key",
+                    "Unique key",
+                    "Foreign key",
+                    "Default key"
+                ]
+            },
+            {
+                "text": "Which command removes a table and its structure?",
+                "answer": "A",
+                "choices": [
+                    "DROP",
+                    "DELETE",
+                    "SELECT",
+                    "UPDATE"
+                ]
+            },
+            {
+                "text": "A row in a relational table is also called a ____.",
+                "answer": "record"
+            },
+            {
+                "text": "Which SQL clause filters rows?",
+                "answer": "D",
+                "choices": [
+                    "ORDER BY",
+                    "GROUP BY",
+                    "FROM",
+                    "WHERE"
+                ]
+            }
+        ]
+    }
+]
